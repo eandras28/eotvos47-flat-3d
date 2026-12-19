@@ -1,0 +1,612 @@
+[
+  {
+    "id": "builtin_duni_bed",
+    "name": "Duni 180×200 Bed (Toro 155)",
+    "category": "Bedroom",
+    "room": "Master Bedroom (12.2 m²)",
+    "roomGroup": "master",
+    "dimensions": "198 × 214 × 100 cm",
+    "material": "Toro 155 Burnt Rust-Cognac Bouclé",
+    "priceHuf": 299900,
+    "url": "https://kanape-shop.hu/Duni-agy9",
+    "notes": "180×200 cm mattress with sculpted surround.",
+    "anchor": [
+      1.15,
+      5.84,
+      0.72
+    ],
+    "box": [
+      0,
+      2.26,
+      4.76,
+      6.92,
+      0,
+      1.05
+    ]
+  },
+  {
+    "id": "builtin_master_nightstands",
+    "name": "Beliani WALGETT Dark Walnut Nightstands (Pair)",
+    "category": "Storage",
+    "room": "Master Bedroom (12.2 m²)",
+    "roomGroup": "master",
+    "dimensions": "40 × 39 × 54 cm (each)",
+    "material": "Dark Walnut Fluted Wood + Black Metal Legs",
+    "priceHuf": 54480,
+    "url": "https://www.beliani.hu/ketfiokos-ejjeliszekreny-walgett-sotetbarna-806339.html",
+    "imageUrl": "https://pictureserver.net/pic_storage/pic/81/68/undef_src_sa_picid_1076340_type_whitesh_image.webp?ver=8",
+    "notes": "Pair of compact 40 cm dark walnut fluted 2-drawer nightstands (2 × 27,240 Ft = 54,480 Ft, free HU delivery).",
+    "anchor": [
+      0.28,
+      4.55,
+      0.62
+    ],
+    "box": [
+      0,
+      0.48,
+      4.32,
+      7.36,
+      0,
+      0.6
+    ]
+  },
+  {
+    "id": "builtin_master_wardrobe",
+    "name": "JYSK ALSTED 3-Door Oak Sideboard",
+    "category": "Storage",
+    "room": "Master Bedroom (12.2 m²)",
+    "roomGroup": "master",
+    "dimensions": "160 × 40 × 80 cm",
+    "material": "Natural Honey Oak Veneer + Push-Open Doors",
+    "priceHuf": 65000,
+    "url": "https://jysk.hu/ebedlo/talaloszekrenyek-vitrinek/talaloszekreny-alsted-3-ajtos-natur-tolgy",
+    "notes": "JYSK ALSTED 3-door handleless natural oak sideboard on 4 cylindrical legs along the Master Bedroom East wall.",
+    "anchor": [
+      3.7,
+      5.84,
+      0.82
+    ],
+    "box": [
+      3.7,
+      4.12,
+      5.04,
+      6.64,
+      0,
+      0.8
+    ]
+  },
+  {
+    "id": "builtin_brown_couch",
+    "name": "Micadoni Ophelia 4-Seater L-Sectional (Green)",
+    "category": "Seating",
+    "room": "Living Room (20.2 m²)",
+    "roomGroup": "living",
+    "dimensions": "236 × 164 × 84 cm",
+    "material": "Olive Green Velvet (Salvador 8)",
+    "priceHuf": 847300,
+    "url": "https://iddesign.eu/ophelia-4-szemelyes-sarokkanape-balos-zold-mic-lc-s-44-f1-ophelia4",
+    "imageUrl": "https://iddesign.eu/img/19013/MIC-3346/MIC-3346.webp?time=1790160008",
+    "notes": "Left-facing plush rounded olive green velvet sectional (Salvador 8), 70 cm in front of walnut shelves.",
+    "anchor": [
+      10.82,
+      4.95,
+      0.65
+    ],
+    "box": [
+      9.8,
+      11.5,
+      3.75,
+      6.18,
+      0,
+      0.88
+    ]
+  },
+  {
+    "id": "builtin_space_chairs",
+    "name": "70s Space-Age Corduroy Chairs (Pair)",
+    "category": "Seating",
+    "room": "Living Room (20.2 m²)",
+    "roomGroup": "living",
+    "dimensions": "66 × 76 × 81 cm (each)",
+    "material": "Dark Espresso Corduroy + Chrome Sled Frame",
+    "url": "",
+    "notes": "One-piece curved tufted cushion on tubular chrome frame.",
+    "candidates": [
+      {
+        "title": "Beliani — Fotel VIND Kordbársony (Light Brown)",
+        "priceHuf": 110960,
+        "note": "New · Ribbed corduroy + steel sled · Free HU delivery",
+        "url": "https://www.beliani.hu/divatos-vilagosbarna-kordbarsony-fotel-vind.html"
+      },
+      {
+        "title": "Beliani — Fotel VIND Kordbársony (Black)",
+        "priceHuf": 106940,
+        "note": "New · Ribbed corduroy + steel sled · Free HU delivery",
+        "url": "https://www.beliani.hu/divatos-fekete-kordbarsony-fotel-vind.html"
+      },
+      {
+        "title": "IKEA — DYVLINGE Forgószék (Kelinge Beige)",
+        "priceHuf": 49990,
+        "note": "New · 1967 Space-Age reissue · HU stock",
+        "url": "https://www.ikea.com/hu/hu/p/dyvlinge-forgoszek-kelinge-bezs-00623862/"
+      },
+      {
+        "title": "Galéria Savaria — Mid-Century Chrome Cantilever (Leather)",
+        "priceHuf": 65000,
+        "note": "Vintage · Tubular chrome sled · HU / Budapest arrangeable",
+        "url": "https://galeriasavaria.hu/termekek/reszletek/butor/7153342/Mid-century-modern-konzolos-csovazas-bor-pihenoszek-fotel-lounge-chair/"
+      },
+      {
+        "title": "Galéria Savaria — 70s Chrome Tubular Chair + Ottoman",
+        "priceHuf": 100000,
+        "note": "Vintage · Chrome frame (reupholsterable) · Budapest Zugló",
+        "url": "https://galeriasavaria.hu/termekek/reszletek/butor/7476767/Csovazas-fotel-es-labtarto-szett/"
+      },
+      {
+        "title": "Galéria Savaria — Vintage IKEA Smedsta Space-Age",
+        "priceHuf": 99000,
+        "note": "Vintage · Tubular chrome swivel · Pest county",
+        "url": "https://galeriasavaria.hu/termekek/reszletek/butor/6732620/Vintage-Ikea-retro-csovazas-space-age-Smedsta-forgo-fotel-moshato-huzattal-krom-labbal/"
+      },
+      {
+        "title": "Galéria Savaria — MAUSER Waldeck Space-Age Cantilever",
+        "priceHuf": 320000,
+        "note": "Vintage · Heavy chromed steel cantilever · Baranya",
+        "url": "https://galeriasavaria.hu/termekek/reszletek/butor/7863013/Ritka-MAUSER-Waldeck-Bauhaus-Space-Age-csovazas-design-fotel/"
+      }
+    ],
+    "anchor": [
+      8.48,
+      4.38,
+      0.62
+    ],
+    "box": [
+      8.05,
+      8.9,
+      3.45,
+      5.3,
+      0,
+      0.85
+    ]
+  },
+  {
+    "id": "builtin_coffee_table",
+    "name": "Smoked-Brown Glass & Chrome Coffee Table",
+    "category": "Tables",
+    "room": "Living Room (20.2 m²)",
+    "roomGroup": "living",
+    "dimensions": "85 × 85 × 39 cm",
+    "material": "Tempered Smoked Bronze Glass + Chrome Tube Frame",
+    "url": "",
+    "notes": "Rounded-corner smoked glass top inside swept chrome rails.",
+    "anchor": [
+      9.67,
+      4.38,
+      0.42
+    ],
+    "box": [
+      9.2,
+      10.14,
+      3.92,
+      4.84,
+      0,
+      0.42
+    ]
+  },
+  {
+    "id": "builtin_terracotta_rug",
+    "name": "Burnt Terracotta Cross-Stitch Rug",
+    "category": "Decor",
+    "room": "Living Room (20.2 m²)",
+    "roomGroup": "living",
+    "dimensions": "365 × 290 × 1.4 cm",
+    "material": "Hand-Tufted Wool Pile",
+    "priceHuf": null,
+    "url": "https://pin.it/2160lsOEl",
+    "notes": "Burnt terracotta wool pile with a subtle grid and small cream cross stitches, placed under the living room seating group.",
+    "anchor": [
+      10.4,
+      3.55,
+      0.08
+    ],
+    "box": [
+      8.14,
+      11.82,
+      3.18,
+      6.12,
+      0,
+      0.03
+    ]
+  },
+  {
+    "id": "builtin_walnut_shelves",
+    "name": "Floor-to-Ceiling Open Walnut Shelves",
+    "category": "Storage",
+    "room": "Living Room (20.2 m²)",
+    "roomGroup": "living",
+    "dimensions": "366 × 34 × 268 cm",
+    "material": "Warm Stained Grainy Walnut (Open-Back)",
+    "url": "",
+    "notes": "Spans from balcony corner to kitchen island, framing the AC.",
+    "anchor": [
+      12.3,
+      4.75,
+      1.45
+    ],
+    "box": [
+      12.15,
+      12.51,
+      2.83,
+      6.5,
+      0,
+      2.68
+    ]
+  },
+  {
+    "id": "builtin_kitchen_island",
+    "name": "Burgundy Tiled Kitchen Island",
+    "category": "Kitchen",
+    "room": "Open Kitchen / Living",
+    "roomGroup": "kitchen",
+    "dimensions": "221 × 94 × 92 cm",
+    "material": "Glossy Oxblood Ceramic Tile",
+    "url": "",
+    "notes": "Square oxblood tiles wrap the countertop and the faces. Floor-length tiled end panels conceal a 42 cm-deep recess for two stools, open on the living-room side.",
+    "anchor": [
+      11.4,
+      2.38,
+      0.96
+    ],
+    "box": [
+      10.28,
+      12.51,
+      1.88,
+      2.98,
+      0,
+      0.95
+    ]
+  },
+  {
+    "id": "builtin_barstools",
+    "name": "Westwing Nino Mango Wood Barstools (Pair)",
+    "category": "Seating",
+    "room": "Open Kitchen / Living",
+    "roomGroup": "living",
+    "dimensions": "40 × 36 × 78 cm (each)",
+    "material": "Lacquered Mango Wood (Dark Brown)",
+    "priceHuf": 169980,
+    "url": "https://www.westwing.hu/nino-mangofa-barszek-hu-23wes64911.html?simple=DEQ23WES64911-201059",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/0613/3107/9307/files/DEQ23WES64911-201059_481c26ccca6e5ad8d1fc3f3e4eeddfa7_dtl_1.jpg",
+    "notes": "Pair of Westwing Collection Nino lacquered mango wood saddle barstools (2 × 84,990 Ft = 169,980 Ft).",
+    "anchor": [
+      11.2,
+      2.94,
+      0.78
+    ],
+    "box": [
+      10.45,
+      11.95,
+      2.72,
+      3.22,
+      0,
+      0.82
+    ]
+  },
+  {
+    "id": "builtin_island_pendants",
+    "name": "Lindby Branford Pendant Lights (Pair, Ø35 cm)",
+    "category": "Lighting",
+    "room": "Living Room / Kitchen Island",
+    "roomGroup": "living",
+    "dimensions": "Ø 35 × 3.6 cm each (drop ~95 cm)",
+    "material": "Glossy Burgundy Steel + Chrome Accents + Black Cable",
+    "priceHuf": 66980,
+    "url": "https://www.feny24.hu/p/lindby-branford-logo-vilagitas-retro-o35-cm-bordo-fem-10053896.html",
+    "imageUrl": "https://lw-cdn.com/images/AC01C77EECA2/k_bc8ea6f4efa115ee0fa6c9a0bbcc9959;w_1600;h_1600;q_100/10053896.jpg",
+    "notes": "Pair of retro Ø35 cm burgundy steel saucer pendants (2 × 33,490 Ft = 66,980 Ft) above the kitchen island.",
+    "anchor": [
+      11.42,
+      2.42,
+      1.74
+    ],
+    "box": [
+      10.75,
+      12.1,
+      2.2,
+      2.64,
+      1.65,
+      2.68
+    ]
+  },
+  {
+    "id": "builtin_kitchen_galley",
+    "name": "Walnut & Stainless Steel Kitchen Galley",
+    "category": "Kitchen",
+    "room": "Kitchen (Konyha)",
+    "roomGroup": "kitchen",
+    "dimensions": "220 × 62 × 268 cm",
+    "material": "Grainy Walnut Slabs + Brushed Stainless Worktop",
+    "priceHuf": null,
+    "url": "https://pin.it/70IDMpDFL",
+    "notes": "Brushed stainless worktop with an integrated sink, a four-burner gas cooktop, and a built-under oven.",
+    "anchor": [
+      11.4,
+      0.62,
+      0.96
+    ],
+    "box": [
+      10.28,
+      12.51,
+      0.25,
+      0.92,
+      0,
+      2.68
+    ]
+  },
+  {
+    "id": "builtin_dining_table",
+    "name": "Circular Dark-Walnut Dining Table",
+    "category": "Tables",
+    "room": "Dining (Étkező)",
+    "roomGroup": "living",
+    "dimensions": "Ø 112 × 75 cm",
+    "material": "Dark-Stained Grainy Walnut",
+    "url": "",
+    "notes": "Pedestal round dining table in the open dining zone.",
+    "anchor": [
+      8.85,
+      1.22,
+      0.78
+    ],
+    "box": [
+      8.25,
+      9.45,
+      0.62,
+      1.82,
+      0,
+      0.78
+    ]
+  },
+  {
+    "id": "builtin_dining_chairs",
+    "name": "Italian Saddle-Leather Cantilever Chairs (×4)",
+    "category": "Seating",
+    "room": "Dining (Étkező)",
+    "roomGroup": "living",
+    "dimensions": "52 × 52 × 80 cm (each)",
+    "material": "Dark-Brown Italian Saddle Leather + Chrome Frame",
+    "url": "",
+    "notes": "4 cantilevered armchairs around the dining table.",
+    "anchor": [
+      8.3,
+      1.75,
+      0.68
+    ],
+    "box": [
+      8,
+      9.7,
+      0.38,
+      2.06,
+      0,
+      0.84
+    ]
+  },
+  {
+    "id": "builtin_dining_print",
+    "name": "Joost Schmidt · Bauhaus Exhibition 1923",
+    "category": "Decor",
+    "room": "Dining (Étkező)",
+    "roomGroup": "living",
+    "dimensions": "76 × 3.5 × 98 cm (framed)",
+    "material": "Matte Printed Paper + Walnut Frame",
+    "url": "https://bauhaus-shop.de/products/poster-bauhaus-plakat-ausstellung-1923-joost-schmi",
+    "notes": "Joost Schmidt’s 1923 Bauhaus exhibition poster, reproduced from a public-domain Wikimedia Commons image. Displayed on the dining-side wall beside the speaker.",
+    "localImage": "assets/bauhaus-1923.jpg"
+  },
+  {
+    "id": "builtin_study_desk",
+    "name": "IKEA EKET & KARLBY Dark Walnut Desk Hack",
+    "category": "Desk / Workspace",
+    "room": "Study Room (6.7 m²)",
+    "roomGroup": "work",
+    "dimensions": "302 × 212 × 74 cm (L-Shape)",
+    "material": "Dark Walnut KARLBY Top + Charcoal EKET Cabinets",
+    "priceHuf": 314860,
+    "url": "https://www.ikea.com/hu/hu/p/karlby-munkalap-dio-furner-30335191/",
+    "notes": "The walnut worktop runs to the wall beside the doorway. The 302 cm run requires a joined or custom worktop. The listed budget is the previous allowance.",
+    "anchor": [
+      5.35,
+      6.95,
+      0.78
+    ],
+    "box": [
+      4.28,
+      6.46,
+      5.2,
+      7.32,
+      0,
+      0.76
+    ],
+    "candidates": [
+      {
+        "title": "IKEA KARLBY Munkalap dió/furnér 246×63.5×3.8 cm",
+        "url": "https://www.ikea.com/hu/hu/p/karlby-munkalap-dio-furner-00335201/",
+        "priceHuf": 119900,
+        "note": "Main front window workbench top"
+      },
+      {
+        "title": "IKEA KARLBY Munkalap dió/furnér 186×63.5×3.8 cm",
+        "url": "https://www.ikea.com/hu/hu/p/karlby-munkalap-dio-furner-30335191/",
+        "priceHuf": 89990,
+        "note": "Left-hand wall return top"
+      },
+      {
+        "title": "IKEA EKET Szekrény 2 ajtóval és 1 polccal (70×35×70 cm)",
+        "url": "https://www.ikea.com/hu/hu/p/eket-szekreny-2-ajtoval-es-1-polccal-sotet-szurke-s39286588/",
+        "priceHuf": 34990,
+        "note": "×3 base cabinets (~104 970 Ft total)"
+      }
+    ]
+  },
+  {
+    "id": "builtin_bath_vanity",
+    "name": "Japanese Green-Tiled Shower-Bath & Full Tiling",
+    "category": "Fixtures",
+    "room": "Bathroom (Fürdő)",
+    "roomGroup": "bathroom",
+    "dimensions": "166 × 72 × 62 cm tub · 2.05 m² room",
+    "material": "Glossy Olive-Green Ceramic Tile + Dark Bronze Rain Shower",
+    "priceHuf": 1850000,
+    "url": "https://hu.pinterest.com/pin/324681454409564880/",
+    "imageUrl": "https://i.pinimg.com/736x/d1/98/cf/d198cfea88df02ec07794e4da866d670.jpg",
+    "notes": "Built-in green-tiled soaking tub with a recessed basin, tiled entry step, and an overhead rain shower.",
+    "anchor": [
+      0.85,
+      3.4,
+      0.72
+    ],
+    "box": [
+      0.33,
+      1.15,
+      2.58,
+      4.24,
+      0,
+      1.8
+    ]
+  },
+  {
+    "id": "builtin_bath_vanity_cabinet",
+    "name": "Dark Walnut Bathroom Vanity Cabinet",
+    "category": "Storage",
+    "room": "Bathroom (Fürdő)",
+    "roomGroup": "bathroom",
+    "dimensions": "60 × 42 × 50 cm",
+    "material": "Dark Walnut Wood + Matte Bronze Pulls",
+    "priceHuf": 145000,
+    "url": "",
+    "notes": "Floating two-drawer dark wood cabinet mounted below the ceramic bathroom sink.",
+    "anchor": [
+      1.72,
+      2.88,
+      0.52
+    ],
+    "box": [
+      1.38,
+      2.05,
+      2.56,
+      3.05,
+      0.18,
+      0.76
+    ]
+  },
+  {
+    "id": "builtin_bath_glass_blocks",
+    "name": "Clear Glass Shower Screen",
+    "category": "Fixtures",
+    "room": "Bathroom (Fürdő)",
+    "roomGroup": "bathroom",
+    "dimensions": "78 × 8 × 206 cm (including frame)",
+    "material": "Clear Glass + Dark Bronze Frame",
+    "priceHuf": 120000,
+    "url": "",
+    "notes": "Fixed clear splash screen on the tub rim with a dark frame. The step end stays open for access.",
+    "anchor": [
+      1.02,
+      2.98,
+      1.65
+    ],
+    "box": [
+      0.95,
+      1.12,
+      2.58,
+      3.42,
+      0.62,
+      2.68
+    ]
+  },
+  {
+    "id": "builtin_hallway_stone_floor",
+    "name": "Hallway Oak Herringbone Parquet Flooring",
+    "category": "Finishes",
+    "room": "Hallway (Gardrób & Előszoba)",
+    "roomGroup": "living",
+    "dimensions": "9.4 m² (matching oak herringbone)",
+    "material": "Warm Oak Herringbone Parquet",
+    "priceHuf": 320000,
+    "url": "",
+    "notes": "Matches the oak herringbone wood flooring used across the rest of the apartment.",
+    "anchor": [
+      4.6,
+      3.5,
+      0.08
+    ],
+    "box": [
+      2.45,
+      6.52,
+      1.05,
+      4.26,
+      0,
+      0.15
+    ]
+  },
+  {
+    "id": "builtin_hall_wardrobe",
+    "name": "Built-in Hallway Wardrobe",
+    "category": "Storage",
+    "room": "Hallway (Gardrób)",
+    "roomGroup": "hall",
+    "dimensions": "308 × 51 × 268 cm",
+    "material": "Dark Walnut + Bronze Pulls",
+    "priceHuf": null,
+    "url": "",
+    "notes": "Five tall doors with overhead cupboards, in the same walnut finish as the planned kitchen cabinetry."
+  },
+  {
+    "id": "builtin_milano_horizontal",
+    "name": "Tubes Milano Horizontal Radiator",
+    "category": "Heating",
+    "room": "Living Room",
+    "roomGroup": "living",
+    "dimensions": "175 \u00d7 26 \u00d7 26 cm (modeled)",
+    "material": "Dark Bronze Finish",
+    "priceHuf": null,
+    "url": "https://www.tubesradiatori.com/en/products/milano-horizontal/",
+    "notes": "Short horizontal version, shown wall-mounted beneath the living-room window. Cross-section dimensions and finish are model assumptions."
+  },
+  {
+    "id": "builtin_utility_laundry_stack",
+    "name": "Stacked Washer & Dryer",
+    "category": "Appliances",
+    "room": "Utility Closet (Kamra)",
+    "roomGroup": "hall",
+    "dimensions": "60 \u00d7 64 \u00d7 172 cm (stack)",
+    "material": "White Appliance Finish + Smoked Door Windows",
+    "priceHuf": null,
+    "url": "",
+    "notes": "Front-loading washer below the dryer in the marked utility closet. Dimensions are a planning allowance until the appliances are selected."
+  },
+  {
+    "id": "builtin_living_three_way_speakers",
+    "name": "Wall-Mounted Three-Way Speakers (Pair)",
+    "category": "Audio",
+    "room": "Living Room",
+    "roomGroup": "living",
+    "dimensions": "27 \u00d7 28 \u00d7 55 cm (each)",
+    "material": "Burgundy Cabinet + Cream Baffle",
+    "priceHuf": null,
+    "url": "",
+    "notes": "Reference-inspired cabinets with separate woofer, midrange and tweeter. Both speakers sit on close-fitting walnut shelves and toe inward by 8°. The midrange and tweeter offsets are mirrored across the pair. Dimensions are for the concept model."
+  },
+  {
+    "id": "builtin_bedside_sconces",
+    "name": "Amber-Glass Bedside Wall Lamps (Pair)",
+    "category": "Lighting",
+    "room": "Main Bedroom",
+    "roomGroup": "master",
+    "dimensions": "28 \u00d7 42 \u00d7 42 cm (each, modeled)",
+    "material": "Amber Glass + Dark Bronze",
+    "priceHuf": null,
+    "url": "",
+    "notes": "Reference-inspired open-bottom amber shades on curved dark bronze arms. One centered above each bedside table."
+  }
+]

@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="icon" href="data:,">
+  <title>Eötvös 47 — Flat planner</title>
+  <link rel="stylesheet" href="style.css">
+  <script type="importmap">{"imports":{"three":"./vendor/three.module.min.js"}}</script>
+</head>
+<body>
+  <header>
+    <div class="brand"><strong>Eötvös 47</strong><small>Flat planner</small></div>
+    <nav aria-label="View">
+      <button id="orbit" aria-pressed="true">3D plan</button>
+      <button id="walk" aria-pressed="false">Walk inside</button>
+      <button data-dialog="drawing">Original drawing</button>
+    </nav>
+    <button class="accent" id="open-budget">Spreadsheet</button>
+  </header>
+  <main>
+    <section class="viewport" aria-label="Interactive apartment model">
+      <div id="view"></div><div id="dots"></div>
+      <p id="status" role="status">Loading the apartment model…</p>
+      <div class="viewport-top">
+        <select id="room" aria-label="Focus room">
+          <option value="all">Whole flat</option><option value="living">Living &amp; dining</option>
+          <option value="kitchen">Kitchen</option><option value="master">Main bedroom</option>
+          <option value="work">Study</option><option value="bathroom">Bathroom</option>
+          <option value="hall">Entrance &amp; hall</option><option value="balcony">Terrace</option>
+        </select>
+        <button id="reset" title="Reset camera">Reset view</button>
+      </div>
+      <p class="hint" id="hint">Drag to orbit · scroll to zoom · select a dot for details</p>
+      <div class="touch" id="touch" hidden aria-label="Walk controls">
+        <button data-key="ArrowUp" aria-label="Forward">↑</button>
+        <div><button data-key="ArrowLeft" aria-label="Left">←</button><button data-key="ArrowDown" aria-label="Backward">↓</button><button data-key="ArrowRight" aria-label="Right">→</button></div>
+      </div>
+    </section>
+    <aside class="settings" aria-label="Model settings">
+      <div class="panel-top"><h1>Apartment</h1><span>3rd floor</span></div>
+      <div class="field"><label for="layout">Layout</label><select id="layout"><option value="planned">Renovation plan</option><option value="existing">Existing flat</option></select></div>
+      <div class="field" id="room-version-field" hidden><label id="room-version-label" for="room-version"></label><select id="room-version"></select></div>
+      <div class="switches">
+        <label><input id="pins" type="checkbox" checked> Item dots</label>
+        <label><input id="doors" type="checkbox" checked> Open doors</label>
+        <label><input id="lights" type="checkbox"> Interior lights</label>
+        <label><input id="context" type="checkbox" checked> Park &amp; neighbors</label>
+      </div>
+      <section class="daylight" aria-labelledby="day-heading">
+        <div class="panel-top"><h2 id="day-heading">Daylight</h2><output id="clock" for="time"></output></div>
+        <input id="time" type="range" min="4.5" max="22" step=".05" value="17.5" aria-label="Time of day">
+        <div class="sun-controls"><small>June 21 · NW-facing terrace</small><button id="play" aria-pressed="false">Play day</button></div>
+        <div class="sun-bearing"><span id="compass" aria-hidden="true">N</span><p id="sun"></p></div>
+      </section>
+      <section class="measurements" aria-labelledby="measure-heading">
+        <h2 id="measure-heading">Measured plan</h2>
+        <dl><div><dt>Main bedroom</dt><dd>4.05 × 3.04 m</dd></div><div><dt>Living room</dt><dd>5.04 × 4.10 m</dd></div><div><dt>Ceiling</dt><dd>2.68 m*</dd></div></dl>
+        <small>*From the previous project's measurement data.</small>
+      </section>
+    </aside>
+  </main>
+  <dialog id="drawing">
+    <div class="dialog-head"><h2>Original floor plan</h2><button data-close>Close</button></div>
+    <img class="drawing" src="assets/floor-plan.jpg" alt="Dimensioned original apartment drawing">
+  </dialog>
+  <dialog id="item">
+    <div class="dialog-head"><div><small id="item-room"></small><h2 id="item-name"></h2></div><button data-close>Close</button></div>
+    <div class="item-grid">
+      <div><div id="preview" aria-label="Rotatable item model"></div><p class="subtle">Drag to rotate · scroll to zoom</p><img id="product-photo" alt="Product reference" hidden></div>
+      <div><dl id="specs"></dl><p id="notes"></p><a id="product" target="_blank" rel="noopener noreferrer" hidden>Open product ↗</a>
+        <form id="edit-item"><label>Planned price (HUF)<input name="price" type="number" min="0"></label><label>Product URL<input name="url" type="url"></label><label>Picture URL<input name="image" type="url"></label><button>Save item</button></form>
+        <h3>Candidate listings</h3><div id="candidates"></div>
+        <form id="add-candidate"><input name="title" placeholder="Listing title" aria-label="Listing title" required><input name="price" type="number" min="0" placeholder="Price (HUF)" aria-label="Listing price"><input name="url" type="url" placeholder="Listing URL" aria-label="Listing URL" required><button>Add candidate</button></form>
+      </div>
+    </div>
+  </dialog>
+  <dialog id="budget">
+    <div class="dialog-head"><div><h2>Items &amp; planned budget</h2><small>Edits are saved in this browser.</small></div><div class="actions"><button id="export">Export CSV</button><button data-close>Close</button></div></div>
+    <label class="filter">Room <select id="filter"></select></label>
+    <div class="table-wrap"><table><thead><tr><th>Item</th><th>Room</th><th>Dimensions</th><th>Price (HUF)</th><th>Product URL</th></tr></thead><tbody id="rows"></tbody></table></div>
+    <form id="expense"><input name="name" placeholder="Add an expense" aria-label="Expense name" required><select name="room" aria-label="Expense room"></select><input name="price" type="number" min="0" placeholder="Price (HUF)" aria-label="Expense price"><input name="url" type="url" placeholder="Product URL" aria-label="Expense URL"><button>Add</button></form>
+    <footer><span id="count"></span><strong id="total"></strong></footer>
+  </dialog>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
